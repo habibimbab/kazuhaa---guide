@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kazuha — Panduan (Genshin Impact)</title>
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111827; --muted:#7f8ea3; --text:#e8eef8; --accent:#43a8ff; --chip:#0e2430; --good:#7fe0ff;
+    }
+    *{box-sizing:border-box}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; margin:0; background:linear-gradient(180deg, #071018, #0b1220 40%); color:var(--text);}
+    header{position:sticky; top:0; backdrop-filter:saturate(150%) blur(8px); background:rgba(8,16,34,.85); border-bottom:1px solid rgba(255,255,255,.03); z-index:5}
+    nav{display:flex; gap:16px; align-items:center; padding:12px 20px; flex-wrap:wrap}
+    nav a{color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px; background:transparent; border:1px solid transparent}
+    nav a:hover{color:var(--text); border-color:#25343f; background:#071826}
+    .container{max-width:1100px; margin:28px auto; padding:0 18px}
+    .grid{display:grid; grid-template-columns: 1.1fr .9fr; gap:20px}
+    @media (max-width: 980px){ .grid{grid-template-columns: 1fr} }
+    .card{background:var(--card); border:1px solid rgba(255,255,255,.03); border-radius:14px; padding:18px; box-shadow:0 8px 30px rgba(0,0,0,.45)}
+    h1{font-size:clamp(28px, 3.4vw, 40px); margin:.2em 0 .4em; line-height:1.05}
+    h2{font-size:clamp(20px, 2.4vw, 28px); margin:0 0 .6em}
+    h3{font-size:clamp(16px, 2vw, 20px); margin:1em 0 .4em}
+    p, li{color:var(--text); opacity:.95}
+    .muted{color:var(--muted)}
+    .chips{display:flex; gap:8px; flex-wrap:wrap}
+    .chip{background:var(--chip); color:var(--good); border:1px solid rgba(255,255,255,.02); padding:6px 10px; border-radius:999px; font-size:13px}
+    table{width:100%; border-collapse:collapse; font-size:14px}
+    th, td{padding:12px 10px; border-bottom:1px solid rgba(255,255,255,.03); text-align:left; vertical-align:top}
+    th{color:#cfd8e6; font-weight:600}
+    .notice{background:#071826; border:1px solid #203343; border-radius:12px; padding:10px 12px; color:#cfe7ff;}
+    .ok{color:var(--good); font-weight:600}
+    .k-card{display:grid; grid-template-columns: 82px 1fr; gap:14px; align-items:center}
+    .k-card img{width:82px; height:82px; border-radius:12px; object-fit:cover; border:1px solid rgba(255,255,255,.03)}
+    a{color:var(--accent)}
+    .footer{margin:28px 0 60px; color:var(--muted); font-size:13px}
+    .nav-title{font-weight:700; color:var(--text); margin-right:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="nav-title">Kazuha — Panduan</div>
+      <a href="#ringkas">Ringkasan</a>
+      <a href="#profil">Profil</a>
+      <a href="#talent">Talent</a>
+      <a href="#konstelasi">Konstelasi</a>
+      <a href="#ascend">Ascend & Material</a>
+      <a href="#build">Build</a>
+      <a href="#sumber">Sumber</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="ringkas" class="grid">
+      <div class="card">
+        <h1>Kaedehara Kazuha <span class="muted">(Anemo • Sword • 5★)</span></h1>
+        <div class="chips" style="margin-bottom:12px">
+          <div class="chip">Peran: Support / Sub-DPS Anemo</div>
+          <div class="chip">Inazuma • Kaedehara Clan</div>
+          <div class="chip ok">Tier: S</div>
+        </div>
+        <p class="muted">Kazuha adalah Anemo sword user dengan kemampuan crowd control, buff elemental damage, dan mobilitas tinggi. Elemental Skill serta Burst miliknya dapat menyerap elemen lain untuk menghasilkan reaksi Swirl yang kuat.</p>
+        <div style="margin-top:12px" class="notice">
+          <strong>Tip singkat:</strong> Gunakan Elemental Skill untuk mengangkat musuh dan lakukan plunge attack agar menghasilkan Swirl luas. Burst untuk memperkuat reaksi elemen tim.
+        </div>
+      </div>
+
+      <aside class="card">
+        <div class="k-card">
+          <img alt="Ikon Kazuha" src="https://static.wikia.nocookie.net/gensin-impact/images/f/f1/Character_Kaedehara_Kazuha_Thumb.png"/>
+          <div>
+            <div><strong>Ulang tahun</strong>: 29 Oktober</div>
+            <div><strong>Afiliasi</strong>: Inazuma, Crux Fleet</div>
+            <div><strong>Konstelasi</strong>: Acer Palmatum</div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:16px">Stat Prioritas</h3>
+        <ul>
+          <li><strong>Sands:</strong> Elemental Mastery</li>
+          <li><strong>Goblet:</strong> Elemental Mastery</li>
+          <li><strong>Circlet:</strong> Elemental Mastery</li>
+          <li class="muted">Substat: EM &gt; Energy Recharge &gt; CRIT</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="profil" class="card" style="margin-top:18px">
+      <h2>Profil</h2>
+      <table>
+        <tr><th>Nama</th><td>Kaedehara Kazuha</td></tr>
+        <tr><th>Elemen</th><td>Anemo</td></tr>
+        <tr><th>Senjata</th><td>Sword</td></tr>
+        <tr><th>Rarity</th><td>5★</td></tr>
+        <tr><th>Ulang Tahun</th><td>29 Oktober</td></tr>
+        <tr><th>Afiliasi</th><td>Inazuma, Crux Fleet</td></tr>
+        <tr><th>Konstelasi</th><td>Acer Palmatum</td></tr>
+      </table>
+    </section>
+
+    <section id="talent" class="card" style="margin-top:18px">
+      <h2>Talent</h2>
+
+      <h3>Normal Attack — <em>Garyuu Bladework</em></h3>
+      <ul>
+        <li><strong>NA:</strong> Hingga 5 tebasan cepat.</li>
+        <li><strong>Charged:</strong> Tebasan dua kali dengan konsumsi stamina.</li>
+        <li><strong>Plunging:</strong> Menyerang dari udara, dengan damage AoE.</li>
+      </ul>
+
+      <h3>Elemental Skill — <em>Chihayaburu</em></h3>
+      <p>Menarik musuh & objek ke arah Kazuha lalu meluncurkan dirinya ke udara, memungkinkan plunging attack <em>Midare Ranzan</em> yang menghasilkan Anemo DMG AoE. Bisa menyerap elemen lain untuk Swirl.</p>
+
+      <h3>Elemental Burst — <em>Kazuha Slash</em></h3>
+      <p>Tebasan besar yang meninggalkan domain Anemo. Domain ini secara periodik memberikan Anemo DMG dan bisa menyerap elemen (Pyro, Hydro, Cryo, Electro) untuk menambah DMG sesuai elemen tersebut.</p>
+
+      <h3>Passive Talents</h3>
+      <ul>
+        <li><strong>Soumon Swordsmanship:</strong> Menyerap elemen saat skill juga memberikan tambahan DMG elemen itu pada plunge attack.</li>
+        <li><strong>Poetics of Fuubutsu:</strong> Saat memicu Swirl, memberi party +0.04% bonus elemen terkait per poin EM Kazuha selama 8 detik.</li>
+        <li><strong>Cloud Strider:</strong> Mengurangi konsumsi stamina sprint 20%.</li>
+      </ul>
+    </section>
+
+    <section id="konstelasi" class="card" style="margin-top:18px">
+      <h2>Konstelasi — Acer Palmatum</h2>
+      <ol>
+        <li><strong>C1 — Scarlet Hills:</strong> Skill tambahan 1 charge.</li>
+        <li><strong>C2 — Yamaarashi Tailwind:</strong> Burst meningkatkan EM anggota tim sebesar 200.</li>
+        <li><strong>C3:</strong> Level Skill +3.</li>
+        <li><strong>C4 — Oozora Genpou:</strong> Setelah menggunakan Skill atau Burst, Kazuha mendapatkan bonus Anemo DMG 0.2% per poin EM selama 8 detik.</li>
+        <li><strong>C5:</strong> Level Burst +3.</li>
+        <li><strong>C6 — Crimson Momiji:</strong> Setelah menggunakan Skill/Plunge, serangan normal, charged, dan plunge mendapatkan Anemo infusion 5 detik.</li>
+      </ol>
+    </section>
+
+    <section id="ascend" class="card" style="margin-top:18px">
+      <h2>Ascend & Material</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="card" style="padding:12px">
+          <h3>Material Ascension</h3>
+          <ul>
+            <li><strong>Vayuda Turquoise</strong> (Sliver → Gemstone)</li>
+            <li><strong>Sea Ganoderma</strong> ×168</li>
+            <li><strong>Maguu Kishin</strong> (Maguu Kenki drop) ×46</li>
+            <li><strong>Treasure Hoarder Insignia</strong> ×(18/30/36)</li>
+            <li>Mora total: ~2.1M</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:12px">
+          <h3>Material Talent</h3>
+          <ul>
+            <li><strong>Teachings/Guide/Philosophies of Diligence</strong> ×(9/63/114)</li>
+            <li><strong>Treasure Hoarder Insignia</strong> ×(18/66/93)</li>
+            <li><strong>Gilded Scale</strong> (Azhdaha) ×18</li>
+            <li><strong>Crown of Insight</strong> ×1</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="build" class="card" style="margin-top:18px">
+      <h2>Build — Artefak & Senjata</h2>
+
+      <h3>Rekomendasi Artefak</h3>
+      <table>
+        <thead><tr><th>Set</th><th>Alasan</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Viridescent Venerer (4pc)</strong></td>
+            <td>Wajib untuk support: kurangi RES elemen musuh, tingkatkan DMG tim.</td>
+            <td>Best in slot Kazuha support.</td>
+          </tr>
+          <tr>
+            <td><strong>2p EM + 2p Anemo DMG</strong></td>
+            <td>Alternatif F2P / hybrid sub-DPS.</td>
+            <td>Tidak sekuat 4VV.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Main Stat & Substat</h3>
+      <ul>
+        <li>Sands: <strong>EM</strong></li>
+        <li>Goblet: <strong>EM</strong></li>
+        <li>Circlet: <strong>EM</strong></li>
+        <li>Substat prioritas: EM &gt; ER &gt; CRIT</li>
+      </ul>
+
+      <h3 style="margin-top:12px">Rekomendasi Senjata</h3>
+      <table>
+        <thead><tr><th>Senjata</th><th>Rarity</th><th>Stat Utama</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Freedom-Sworn</strong></td>
+            <td>5★</td>
+            <td>EM</td>
+            <td>Signature weapon Kazuha.</td>
+          </tr>
+          <tr>
+            <td><strong>Iron Sting</strong></td>
+            <td>4★</td>
+            <td>EM</td>
+            <td>F2P craftable, sangat cocok.</td>
+          </tr>
+          <tr>
+            <td><strong>Sacrificial Sword</strong></td>
+            <td>4★</td>
+            <td>ER</td>
+            <td>Untuk lebih banyak Skill cast.</td>
+          </tr>
+          <tr>
+            <td><strong>Xiphos' Moonlight</strong></td>
+            <td>4★</td>
+            <td>EM</td>
+            <td>Bagus, juga memberi ER party.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Contoh Tim</h3>
+      <ul>
+        <li><strong>National Team:</strong> Kazuha • Xiangling • Xingqiu • Bennett</li>
+        <li><strong>Freeze Team:</strong> Kazuha • Ayaka • Kokomi • Diona</li>
+        <li><strong>Overload/Bloom:</strong> Kazuha • Beidou • Fischl • Dendro Traveler</li>
+      </ul>
+    </section>
+
+    <section id="sumber" class="card" style="margin-top:18px">
+      <h2>Sumber & Catatan</h2>
+      <ul>
+        <li>Data resmi diambil dari wiki Genshin, KQM, Game8.</li>
+      </ul>
+      <p class="muted">Terakhir diperbarui: 1 September 2025.</p>
+    </section>
+
+    <div class="footer">Dibuat untuk referensi panduan Genshin Impact. Bukan materi resmi HoYoverse.</div>
+  </main>
+</body>
+</html>
